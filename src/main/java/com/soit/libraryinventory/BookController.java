@@ -1,4 +1,3 @@
-
 package com.soit.libraryinventory;
 
 import com.soit.libraryinventory.entity.Book;

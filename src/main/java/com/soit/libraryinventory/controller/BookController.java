@@ -1,5 +1,5 @@
 
-package com.soit.libraryinventory;
+package com.soit.libraryinventory.controller;
 
 import com.soit.libraryinventory.entity.Book;
 import com.soit.libraryinventory.service.BookService;

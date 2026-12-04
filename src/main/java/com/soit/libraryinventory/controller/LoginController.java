@@ -10,5 +10,11 @@ public class LoginController {
     public String login() {
         return "login";
     }
+
+    // Send the site root to the book catalog (login is enforced by Spring Security)
+    @GetMapping("/")
+    public String home() {
+        return "redirect:/Books/book";
+    }
 }
 
